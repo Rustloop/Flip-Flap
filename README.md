@@ -12,7 +12,9 @@ Vos films et vos séries, réunis sur votre ordinateur : des idées à votre go�
 
 Gratuit · En français · Windows 10 et 11 (64 bits) · [Nouveautés](../../releases/latest) · [Feuille de route](FEUILLE-DE-ROUTE.md)
 
-<img src="images/accueil.webp" alt="La page « Ce soir » : un film proposé en grand, d’autres idées à côté">
+<a href="images/teaser.mp4"><img src="images/teaser.webp" alt="Aperçu animé de Flip Flap : une idée pour ce soir, choisie selon vos goûts"></a>
+
+**[▶️ Voir la vidéo avec le son](images/teaser.mp4)** · 40 secondes
 
 </div>
 
@@ -24,6 +26,12 @@ Gratuit · En français · Windows 10 et 11 (64 bits) · [Nouveautés](../../rel
 - 👥 **Être plusieurs.** Un profil par personne, avec ses notes et ses envies, et une vue « Ensemble ».
 
 ## Un tour en images
+
+### Une idée dès l'ouverture
+
+Un film de votre liste en grand, d'autres idées à côté, et vos séries à l'épisode où vous en êtes.
+
+<img src="images/accueil.webp" alt="La page « Ce soir » : un film proposé en grand, d’autres idées à côté">
 
 ### Des idées qui vous ressemblent
 
