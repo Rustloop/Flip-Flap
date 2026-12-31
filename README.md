@@ -1,23 +1,95 @@
+<div align="center">
+
+<img src="images/icone.png" width="96" alt="">
+
 # Flip Flap
 
-Vos films et vos séries, sur votre ordinateur : quoi regarder ce soir, bandes-annonces, suivi et notes de chacun.
+**On regarde quoi ce soir ?**
+
+Vos films et vos séries, réunis sur votre ordinateur : des idées à votre goût, les bandes-annonces,<br>les prochaines sorties, et le suivi de chacun à la maison.
+
+### [⬇️ Télécharger pour Windows](../../releases/latest/download/Installer-Flip-Flap.exe)
+
+Gratuit · En français · Windows 10 et 11 (64 bits) · [Nouveautés](../../releases/latest)
+
+<img src="images/accueil.webp" alt="La page « Ce soir » : un film proposé en grand, d’autres idées à côté">
+
+</div>
+
+## Ce que fait Flip Flap
+
+- 🌙 **Choisir vite.** « Ce soir » reprend vos séries à l'épisode où vous en êtes et propose un film de votre liste.
+- ✨ **Trouver selon vos goûts.** Plus vous notez, plus les idées vous ressemblent, et chacune dit pourquoi elle est là.
+- 📅 **Ne rien manquer.** Les sorties au cinéma, les arrivées chez vous et les prochains épisodes de vos séries.
+- 👥 **Être plusieurs.** Un profil par personne, avec ses notes et ses envies, et une vue « Ensemble ».
+
+## Un tour en images
+
+### Des idées qui vous ressemblent
+
+Des milliers de films et de séries, à trier selon vos goûts et à filtrer par genre, sujet, époque, pays, acteur ou prix reçu.
+
+<img src="images/decouvrir.webp" alt="« Découvrir », trié selon vos goûts, avec la raison sous chaque affiche">
+
+### Une seule fiche pour tout savoir
+
+Bande-annonce, résumé, distribution, prix, saga, épisodes, et les notes de chacun.
+
+<img src="images/fiche.webp" alt="La fiche du film Interstellar, avec les notes d’Alex et de Camille">
+
+### Le calendrier des sorties
+
+Par jour, par semaine ou par mois. Les diamants montrent ce qui est le plus attendu, par le public et par vous.
+
+<img src="images/calendrier.webp" alt="Le calendrier du mois de février, avec les sorties de chaque jour">
+
+### Partagé avec vos proches
+
+Vos envies communes, vos coups de cœur et vos désaccords, et des titres à se conseiller.
+
+<img src="images/echanges.webp" alt="« Échanges » : le fil des envies communes entre Alex et Camille">
+
+<table>
+<tr>
+<td width="68%" valign="top">
+
+### Et aussi
+
+- **Trouver un film** : une bande-annonce à la fois, et vous dites si elle vous tente.
+- **Sur ce PC** : vos vidéos, à lancer et à reprendre là où vous vous étiez arrêté, avec VLC.
+- **Netflix** : reprenez votre historique, sans donner votre mot de passe.
+- **Quiz cinéma**, seul ou à deux, chacun son téléphone.
+- **Univers** : les incontournables d'un genre, d'une décennie ou d'un pays.
+- **Vos statistiques** : temps passé, trophées, et les films qui vous accordent ou vous opposent.
+- **Sur votre téléphone**, à la maison, avec un simple QR code.
+- **Petit ordinateur ou connexion lente** : des réglages pour rester fluide.
+
+</td>
+<td width="32%"><img src="images/telephone.webp" alt="Flip Flap sur un téléphone"></td>
+</tr>
+</table>
 
 ## Installer
 
 1. Téléchargez **[Installer-Flip-Flap.exe](../../releases/latest/download/Installer-Flip-Flap.exe)**.
-2. Ouvrez-le, puis cliquez sur « Installer ». Il faut Windows 10 ou 11 (64 bits).
-3. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur « Informations complémentaires », puis sur « Exécuter quand même » : Flip Flap n'est pas signé par un éditeur.
+2. Ouvrez-le, puis cliquez sur « Installer ».
+3. Au premier lancement, donnez une clé TMDB : elle est gratuite et sert aux affiches et aux bandes-annonces.
 
-Au premier lancement, Flip Flap demande une clé TMDB, gratuite, pour les affiches et les bandes-annonces.
+> **Windows affiche « Windows a protégé votre ordinateur » ?** Flip Flap n'est pas signé par un éditeur. Cliquez sur « Informations complémentaires », puis sur « Exécuter quand même ».
 
-## Mettre à jour
+**Mettre à jour :** une nouvelle version s'annonce dans la cloche, avec son bouton. Rien ne s'installe sans vous. Vos profils, vos notes et vos listes ne bougent pas.
 
-Dans Flip Flap : Réglages, « Mises à jour ». Vos profils, vos notes et vos listes ne bougent pas.
+## Vos données restent chez vous
 
-## Vos données
+Ni compte à créer, ni publicité. Vos listes et vos notes sont enregistrées sur votre ordinateur. Elles n'en sortent que si vous le décidez :
 
-Elles restent sur votre ordinateur. Ce dépôt ne contient que les versions à télécharger.
+- **une liste que vous partagez** part chiffrée ; seules les personnes qui ont votre lien peuvent la lire, et arrêter le partage l'efface ;
+- **un échange avec un proche** passe par un dossier Google Drive que vous partagez avec lui ;
+- **un signalement** (un souci, une idée) part chiffré vers l'auteur de Flip Flap.
+
+Pour les affiches, les fiches et les dates, Flip Flap interroge les sites cités plus bas.
 
 ---
 
-This product uses the TMDB API but is not endorsed or certified by TMDB. Sources : TMDB, TVmaze, AlloCiné, Wikidata.
+<sub>Ce dépôt contient les versions à télécharger, pas le code. Les profils des images sont fictifs ; les affiches et les images des films appartiennent à leurs ayants droit.<br>
+This product uses the TMDB API but is not endorsed or certified by TMDB. Sources : TMDB, TVmaze, AlloCiné, Wikidata.</sub>
