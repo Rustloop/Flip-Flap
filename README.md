@@ -10,7 +10,7 @@ Vos films et vos séries, réunis sur votre ordinateur : des idées à votre go�
 
 ### [⬇️ Télécharger pour Windows](../../releases/latest/download/Installer-Flip-Flap.exe)
 
-Gratuit · En français · Windows 10 et 11 (64 bits) · [Nouveautés](../../releases/latest)
+Gratuit · En français · Windows 10 et 11 (64 bits) · [Nouveautés](../../releases/latest) · [Feuille de route](FEUILLE-DE-ROUTE.md)
 
 <img src="images/accueil.webp" alt="La page « Ce soir » : un film proposé en grand, d’autres idées à côté">
 
@@ -79,6 +79,18 @@ Vos envies communes, vos coups de cœur et vos désaccords, et des titres à se 
 
 **Mettre à jour :** une nouvelle version s'annonce dans la cloche, avec son bouton. Rien ne s'installe sans vous. Vos profils, vos notes et vos listes ne bougent pas.
 
+## La suite
+
+Le partage entre proches, des étiquettes plus justes, un meilleur choix du soir, le téléphone et la tablette, des jeux : tout est dans la **[feuille de route](FEUILLE-DE-ROUTE.md)**.
+
+Une idée, un souci ? [Écrivez-le ici](../../issues/new). Et si Flip Flap vous plaît, une étoile ⭐ en haut de cette page aide les autres à le trouver.
+
+## Encourager Flip Flap
+
+Flip Flap est gratuit et le reste. Si vous voulez encourager son auteur, vous pouvez lui offrir un café. Un don ne débloque rien : tout le monde a la même application.
+
+**[☕ Offrir un café](https://ko-fi.com/rustloop)**
+
 ## Vos données restent chez vous
 
 Ni compte à créer, ni publicité. Vos listes et vos notes sont enregistrées sur votre ordinateur. Elles n'en sortent que si vous le décidez :
@@ -88,6 +100,10 @@ Ni compte à créer, ni publicité. Vos listes et vos notes sont enregistrées s
 - **un signalement** (un souci, une idée) part chiffré vers l'auteur de Flip Flap.
 
 Pour les affiches, les fiches et les dates, Flip Flap interroge les sites cités plus bas.
+
+## In English
+
+Flip Flap is a free movie and TV show tracker for Windows: what to watch tonight, recommendations based on your ratings, trailers, a release calendar, episode tracking and one profile per person. Your data stays on your computer. The interface is in French only for now.
 
 ---
 
