@@ -6,7 +6,7 @@
 
 **On regarde quoi ce soir ?**
 
-Vos films et vos séries, réunis sur votre ordinateur : des idées à votre goût, les bandes-annonces,<br>les prochaines sorties, et le suivi de chacun à la maison.
+Vos films et vos séries, réunis sur votre ordinateur : des idées à votre goût, les bandes-annonces, les prochaines sorties, et le suivi de chacun à la maison.
 
 ### [⬇️ Télécharger pour Windows](../../releases/latest/download/Installer-Flip-Flap.exe)
 
