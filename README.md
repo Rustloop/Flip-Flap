@@ -12,9 +12,9 @@ Vos films et vos séries, réunis sur votre ordinateur : des idées à votre go�
 
 Gratuit · En français · Windows 10 et 11 (64 bits) · [Nouveautés](../../releases/latest) · [Feuille de route](FEUILLE-DE-ROUTE.md)
 
-<a href="images/teaser.mp4"><img src="images/teaser.webp" alt="Aperçu animé de Flip Flap : une idée pour ce soir, choisie selon vos goûts"></a>
+<a href="https://github.com/user-attachments/assets/bbbc2969-7eab-4b0d-b4aa-81ac24598a0a"><img src="images/teaser.webp" alt="Aperçu animé de Flip Flap : une idée pour ce soir, choisie selon vos goûts"></a>
 
-**[▶️ Voir la vidéo avec le son](images/teaser.mp4)** · 40 secondes
+**[▶️ Voir la vidéo avec le son](https://github.com/user-attachments/assets/bbbc2969-7eab-4b0d-b4aa-81ac24598a0a)** · 40 secondes
 
 </div>
 
@@ -26,6 +26,10 @@ Gratuit · En français · Windows 10 et 11 (64 bits) · [Nouveautés](../../rel
 - 👥 **Être plusieurs.** Un profil par personne, avec ses notes et ses envies, et une vue « Ensemble ».
 
 ## Un tour en images
+
+### En vidéo, avec le son
+
+https://github.com/user-attachments/assets/bbbc2969-7eab-4b0d-b4aa-81ac24598a0a
 
 ### Une idée dès l'ouverture
 
